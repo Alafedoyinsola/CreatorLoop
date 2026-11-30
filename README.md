@@ -4,13 +4,7 @@
 
 Built for the **World Is Flat Hackathon 2026**, CreatorLoop enables borderless creator recognition and engagement through non-custodial Web3 tipping.
 
----
-
-## Hackathon Submission Details
-
-- **Hackathon:** World Is Flat Hackathon 2026
-- **Track:** `To be confirmed`
-- **Formal Problem Statement:** `To be confirmed against the official hackathon submission requirements`
+**▶ Live app: https://creator-loop-one.vercel.app**
 
 ---
 
@@ -124,12 +118,12 @@ src/
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (`20.19+` or `22.12+` recommended)
 - [npm](https://www.npmjs.com/)
-- [MetaMask](https://metamask.io/) browser extension configured with Robinhood Chain Mainnet
+- [MetaMask](https://metamask.io/) browser extension (only needed for wallet features; the app adds or switches to Robinhood Chain Mainnet using the parameters above)
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <repository-url>
-cd world-is-flat-hackathon
+git clone https://github.com/Alafedoyinsola/CreatorLoop.git
+cd CreatorLoop
 npm install
 ```
 
@@ -162,4 +156,5 @@ npm run preview
 - **Local Storage for Profiles:** User-created creator profiles are stored in the browser's `localStorage`. They are not synchronized across devices via a decentralized registry or backend server.
 - **Demo vs. On-Chain Content:** Featured challenges, activity feed entries, and pre-seeded creator profiles (e.g., Elena Vance, Marcus Chen) are demonstration UI mockups designed to showcase the platform's vision. Only user-initiated $WIF tips execute on the real Robinhood Chain Mainnet.
 - **MetaMask & Network Dependency:** While browsing discovery tabs and challenges works in any modern browser, wallet connection, creator profile creation, and tipping require MetaMask connected to Robinhood Chain Mainnet (`4663`) with ETH (for gas) and $WIF tokens.
-- **Client-Side Architecture:** The application is a client-side single-page application without a dedicated backend server or hosted database.
+- **Client-Side Architecture:** The application is a client-side single-page application without a dedicated backend server or hosted database. No environment variables are required.
+- **No Automated Tests:** Quality checks are currently limited to ESLint and the TypeScript production build.
